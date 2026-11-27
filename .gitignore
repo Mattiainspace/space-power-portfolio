@@ -1,0 +1,16 @@
+# LTspice temporary files
+*.raw
+*.log
+*.op.raw
+*.net
+
+# MATLAB / Simulink generated artifacts
+slprj/
+*.slxc
+*.asv
+
+# Python environment & cache
+__pycache__/
+*.pyc
+.venv/
+venv/
